@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input[required]{
+            border: 2px solid red;
+        }
+        input[type="email"]{/*attribute value*/
+            background-color: blue;
+        }
+        div[class~="highlite"]{/*mutiple values*/
+            background-color: brown;
+        }
+        p[lang |="en"]{             /* [attr|=value] exact or start with value*/
+         background-color: gold;
+        }
+        a[href^="https"]{/*stat with*/
+            color: darkcyan;
+        }
+        img[src$="jpeg"]{/* dollar-end-with*/
+            width: 120px;
+            border: 2px dashed rgb(252, 8, 8);
+        }
+        a[href*="about"]{ /* asterisk */
+            font-weight: bold;
+            text-decoration: underline;
+            color: fuchsia;
+        }
+    </style>
+</head>
+<body>
+    <h2>css attributes selectors</h2>
+    <input type="text" placeholder="your name" required><br><br>
+    <input type="email" placeholder="email">
+    <div class="box highlite">box</div>
+    <p lang="en">english paragraph</p>
+    <a href="https://examle.com/login">login</a><br><br>
+    <img src="https://images.pexels.com/photos/19467551/pexels-photo-19467551.jpeg" alt="sample image"><br><br>
+    <a href="https://example.com/about">about us</a>
+
+</body>
+</html>

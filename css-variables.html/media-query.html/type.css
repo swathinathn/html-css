@@ -1,0 +1,21 @@
+.content{
+    background-color: aquamarine;
+    padding: 20px;
+    font-size: 18px;
+    text-align: center;
+}
+@media screen and (max-width:600px){
+    .content{
+   background-color:orange ;
+   font-size: 16px;
+    }
+}
+@media print{
+    .content{
+        background-color: blue;
+        color: white;
+        font-size: 18px;
+        border: 5px solid burlywood;
+        
+    }
+}

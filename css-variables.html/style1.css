@@ -1,0 +1,15 @@
+:root{
+    --main-color:rgb(5, 5, 5);
+    --padding-size: 10px;
+    --text-color:rgba(97, 243, 117, 0.77);
+}
+.box{
+    background-color: var(--main-color);
+    padding: var(--padding-size);
+    border: 1px solid #333;
+    border-radius: 5px;
+    color:var(--text-color);
+    width: 500px;
+    margin: 20px auto;
+    text-align: center;
+}

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        
+        .main{
+            
+            display: grid;
+            gap: 10px 10px;
+            grid-template-columns: auto auto  auto;
+            width: 500px; 
+            height: 500px;
+            margin: 10%;
+            margin-left: 30%;
+           
+        }
+        .box1{
+            width:150px ;
+            height: 150px;
+            background-color: rgb(0, 0, 0);
+        }
+        .navbar{
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 50px;
+            width: 100%;
+            display: flex;
+            color: rgb(250, 248, 248);
+            background-color: rgba(0, 0, 255, 0.742);
+            align-items: center;
+            padding-left: 0 20px;
+            
+
+        }
+        .sidebar{
+            position: fixed;
+            top: 60px;
+            left: 0;
+            width: 120px;
+            height: 100%;
+            background-color: #f4f4f4;
+            padding-top: 10px;
+
+        }
+        .sidebar ul{
+            list-style: none;
+            padding: 0;
+
+        }
+        .sidebar li{
+            padding: 10px;
+            cursor: pointer;
+            font-size: 14px;
+            color: #333;
+
+        }
+        .sidebar li.active{
+            color: #1976d2;
+            font-weight: bold;
+
+        }
+        .sidebar li.locked{
+            color: grey;
+            cursor: not-allowed;
+        }
+        .box1{
+            width: 150px;
+            height: 150px;
+            background-color: black;
+            
+        }
+        h1{
+            color: #f4f4f4;
+            background-color: #1976d2;
+            text-align: center;
+            height: 50%;
+            width: 100%;
+            margin-top: 0%;
+        }
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <ul>
+            <li class="active">level 1</li>
+            <li>level 2</li>
+            <li>level 3</li>
+            <li class="locked">level 4</li>
+        </ul>
+    </div>
+     
+    <h1>this is a game</h1>
+    <div class="main">
+        <div class="box1"></div>
+        <div class="box1"></div>
+        <div class="box1"></div>
+        <div class="box1"></div>
+        <div class="box1"></div>
+        <div class="box1"></div>
+        <div class="box1"></div>
+        <div class="box1"></div>
+        <div class="box1"></div>
+        <div class="box1"></div>
+        <div class="box1"></div>
+        <div class="box1"></div>
+        <div class="box1"></div>
+        <div class="box1"></div>
+        <div class="box1"></div> 
+        <div class="box1"></div>
+        <div class="box1"></div>
+        <div class="box1"></div>
+        <div class="box1"></div>
+        <div class="box1"></div>
+        
+    </div>
+</body>
+</html>

@@ -1,0 +1,17 @@
+nav {
+  background-color: darkblue;
+}
+nav ul {
+  list-style: none;
+}
+nav ul li {
+  display: inline;
+}
+nav ul li a {
+  color: azure;
+  text-decoration: none;
+  padding: 20px;
+}
+nav ul li a:hover {
+  color: darkred;
+}

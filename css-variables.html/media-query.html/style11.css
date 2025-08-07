@@ -1,0 +1,19 @@
+.respo-box{
+    background-color: blue;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+/* small device phone    */
+@media(max-width:480px){
+    .respo-box{
+        background-color: rgb(222, 35, 235);
+        font-size: 12px;
+    }
+}
+@media(min-width:481px) and (max-width:768px){
+    .respo-box{
+        background-color: rgb(17, 66, 2);
+        font-size: 18px;
+    }
+}
